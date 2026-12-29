@@ -4,7 +4,7 @@ Roteiro para quem for **apresentar ou ensinar** este recurso (**Introduction to 
 
 O fio condutor vem do livro-companheiro:
 
-> Lopes et al. (2026). *Aprendizado de Mundo Aberto em Poços de Petróleo: da detecção baseada em regras à explicabilidade por agentes de linguagem.* ISBN 978-65-02-28836-8. DOI [10.5281/zenodo.22306796](https://doi.org/10.5281/zenodo.22306796). CC BY 4.0.
+> Lopes et al. (2026). *Aprendizado de Mundo Aberto em Poços de Petróleo: da detecção baseada em regras à explicabilidade por agentes de linguagem.* ISBN 978-65-02-28836-8. DOI [10.5281/zenodo.22306795](https://doi.org/10.5281/zenodo.22306795). CC BY 4.0.
 
 As referências "Cap. N" e "Ap. E" abaixo são capítulos e apêndices desse livro. As gravações do 4º Workshop on 3W (Partes 1 e 2) estão linkadas no [README](README.md#-classes-and-previous-material); elas cobrem a **versão anterior** do material (antes do toolkit 3.2.1), então servem só como referência de ritmo.
 
@@ -385,7 +385,7 @@ Os notebooks chamam o toolkit direto, então os auxiliares que o embrulhavam sa�
 
 ## 15. Referências
 
-- **Livro:** Lopes, L. G. O. et al. (2026). *Aprendizado de Mundo Aberto em Poços de Petróleo.* DOI [10.5281/zenodo.22306796](https://doi.org/10.5281/zenodo.22306796). Cap. 3 (dados), 4 (avaliação), 5 (aprendizado profundo), 6 (novidade e agrupamento), 7 (sistema dual), 8 (ensemble binário), 9 (mundo aberto), 12 (Mahalanobis), 16 (síntese); Ap. D (reprodução) e Ap. E (prática).
+- **Livro:** Lopes, L. G. O. et al. (2026). *Aprendizado de Mundo Aberto em Poços de Petróleo.* DOI [10.5281/zenodo.22306795](https://doi.org/10.5281/zenodo.22306795). Cap. 3 (dados), 4 (avaliação), 5 (aprendizado profundo), 6 (novidade e agrupamento), 7 (sistema dual), 8 (ensemble binário), 9 (mundo aberto), 12 (Mahalanobis), 16 (síntese); Ap. D (reprodução) e Ap. E (prática).
 - **3W Project:** [github.com/petrobras/3W](https://github.com/petrobras/3W); [3W Dataset](../../dataset/README.md); [3W Toolkit](../../toolkit/ThreeWToolkit/README.md); [3W Dataset no Figshare](https://figshare.com/projects/3W_Dataset/251195).
 - **Tutoriais do toolkit:** [Introduction to 3WToolkit v2.0.0](../introduction_to_3w_toolkit_v2.0.0/README.md) (escritos para o toolkit 2.0.0) e as [demos do toolkit 3.x](../../toolkit/demos/).
 - **Este recurso:** [README](README.md).

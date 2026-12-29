@@ -25,7 +25,7 @@ If you wish to cite the 3W Project itself and/or its main resources, please refe
 
 ## Books
 
-1. L.G.O. Lopes, T.M.A. Vieira, E.T.L. Junior, W.W.M. Lira, P.E. Aranha, R.E.V. Vargas. Aprendizado de Mundo Aberto em Poços de Petróleo: Da detecção baseada em regras à explicabilidade por agentes de linguagem. Open Book Propose. 2026. https://doi.org/10.5281/zenodo.22306796.
+1. L.G.O. Lopes, T.M.A. Vieira, E.T.L. Junior, W.W.M. Lira, P.E. Aranha, R.E.V. Vargas. Aprendizado de Mundo Aberto em Poços de Petróleo: Da detecção baseada em regras à explicabilidade por agentes de linguagem. Open Book Propose. 2026. https://doi.org/10.5281/zenodo.22306795.
 1. I. Yousef, S.L. Shah, R.B. Gopaluni. Evaluation Benchmarks. Springer Nature. 2026. https://doi.org/10.1007/978-3-032-22126-1_2.
 1. E. Ogasawara , R. Salles , F. Porto , E. Pacitti. Event Detection in Time Series. Springer Nature Switzerland. 2025. https://link.springer.com/book/10.1007/978-3-031-75941-3.
 
