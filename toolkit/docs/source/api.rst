@@ -71,3 +71,19 @@ Assessment & Evaluation
 
    ModelAssessment
    AssessmentVisualization
+
+Event Detection Metrics
+=======================
+
+.. currentmodule:: ThreeWToolkit.metrics
+
+.. autosummary::
+   :toctree: api
+   :nosignatures:
+
+   SoftEDResult
+   event_onsets
+   softed_evaluation
+   softed_precision_score
+   softed_recall_score
+   softed_f1_score

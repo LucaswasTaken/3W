@@ -14,7 +14,7 @@ and is structured in the following submodules:
 * **dataset**: dataset loaders, subsets, transformations, and dataset
   output abstractions;
 * **feature_extraction**: feature extraction methods and adapters;
-* **metrics**: classification and regression metrics;
+* **metrics**: classification, regression and event detection (SoftED) metrics;
 * **models**: model wrappers and model implementations;
 * **preprocessing**: data cleaning, normalization, remapping, imputation,
   label filling, and related preprocessing steps;
